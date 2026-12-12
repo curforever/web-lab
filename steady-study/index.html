@@ -1,0 +1,1765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>稳步学习｜12 周投资学习站</title>
+  <style>
+    :root{--ink:#15231d;--muted:#68766e;--paper:#fbfaf6;--card:#fffefb;--line:#dbe1d9;--mint:#e1f2e8;--green:#19724f;--gold:#b47718;--gold-bg:#fff4dc;--red:#a9413a;--red-bg:#fbe8e5;--blue:#376b86;--shadow:0 12px 30px rgba(28,48,38,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.shell{max-width:1240px;margin:auto;padding:0 22px 40px}.hero{padding:42px 0 26px;border-bottom:1px solid var(--line);display:flex;gap:26px;align-items:flex-end;justify-content:space-between}.eyebrow{color:var(--green);font-size:13px;font-weight:800;letter-spacing:.08em}.hero h1{font-size:clamp(31px,5vw,52px);letter-spacing:-.045em;margin:4px 0 8px;line-height:1.08}.hero p{max-width:650px;margin:0;color:var(--muted);font-size:16px}.safety{max-width:325px;padding:13px 16px;border:1px solid #a8d9bb;background:var(--mint);border-radius:12px;font-size:13px}.safety strong{color:var(--green)}
+    nav{position:sticky;top:0;z-index:9;display:flex;gap:6px;padding:12px 0;background:rgba(251,250,246,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}.navbtn{border:0;background:transparent;color:var(--muted);padding:9px 12px;border-radius:8px;font-weight:700}.navbtn.active,.navbtn:hover{background:var(--mint);color:var(--green)}main{padding-top:24px}.page{display:none}.page.active{display:block}.grid{display:grid;gap:16px}.grid.two{grid-template-columns:minmax(0,1.25fr) minmax(290px,.75fr)}.grid.three{grid-template-columns:repeat(3,1fr)}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:19px;box-shadow:var(--shadow)}.card h2,.card h3{margin:0 0 8px;line-height:1.3}.card h2{font-size:21px}.card h3{font-size:16px}.hint,.small{color:var(--muted);font-size:13px}.metric{display:grid;gap:5px;min-height:125px}.metric strong{font-size:31px;line-height:1.05}.bar{height:10px;overflow:hidden;border-radius:99px;background:#e8ede8}.bar i{display:block;height:100%;background:var(--green);width:0;transition:width .25s}.callout{padding:13px 15px;border-radius:10px;background:var(--mint);border-left:4px solid var(--green)}.warn{background:var(--gold-bg);border-left-color:var(--gold)}.danger{background:var(--red-bg);border-left-color:var(--red)}.action{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:9px;min-height:38px;padding:8px 13px;background:var(--green);color:#fff;font-weight:800}.action.secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}.action.danger{background:var(--red-bg);color:var(--red);border:0}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.week-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.week{min-height:135px;text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:13px}.week:hover,.week.active{border-color:var(--green);box-shadow:0 8px 16px rgba(25,114,79,.12)}.week .n{color:var(--green);font-size:12px;font-weight:800}.week strong{display:block;margin:5px 0;line-height:1.3}.tag{display:inline-block;border-radius:99px;padding:2px 8px;font-size:12px;font-weight:800;background:#edf1ed;color:var(--muted)}.tag.done{background:var(--mint);color:var(--green)}.tag.lock{background:var(--red-bg);color:var(--red)}.lesson-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.lesson-head h2{font-size:28px}.section-title{font-size:13px;color:var(--green);font-weight:900;letter-spacing:.04em;margin:15px 0 5px}.list{display:grid;gap:8px;padding:0;margin:8px 0;list-style:none}.check{display:grid;grid-template-columns:20px 1fr;gap:9px;align-items:start;padding:10px;border:1px solid var(--line);border-radius:9px;background:#fff}.check input{accent-color:var(--green);width:17px;height:17px;margin:3px 0 0}.record label,label{display:grid;gap:5px;color:var(--muted);font-size:13px;font-weight:800}input,textarea,select{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 10px;color:var(--ink);background:#fff}textarea{min-height:92px;resize:vertical}.form{display:grid;gap:12px}.form.two{grid-template-columns:repeat(2,1fr)}.quiz-options{display:grid;gap:8px;margin-top:10px}.quiz-options button{border:1px solid var(--line);border-radius:8px;text-align:left;background:white;padding:10px}.quiz-options button:hover{border-color:var(--green)}.quiz-options .right{background:var(--mint);border-color:#9dd4b3}.quiz-options .wrong{background:var(--red-bg);border-color:#e3aaa5}.feedback{margin-top:10px;padding:11px;border-radius:9px;background:#f2f4f1;color:var(--muted)}.feedback.good{background:var(--mint);color:var(--green)}.feedback.bad{background:var(--red-bg);color:var(--red)}table{width:100%;border-collapse:collapse;font-size:13px}th,td{border-bottom:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}th{color:var(--muted);font-size:12px}.scroll{overflow:auto}.empty{color:var(--muted);padding:18px;border:1px dashed var(--line);border-radius:10px}.resource a{color:var(--blue);font-weight:800;text-decoration:none}.resource a:hover{text-decoration:underline}.privacy{display:grid;gap:9px}.toast{position:fixed;right:20px;bottom:20px;z-index:50;max-width:360px;background:var(--ink);color:#fff;padding:11px 14px;border-radius:9px;opacity:0;transform:translateY(10px);pointer-events:none;transition:.2s}.toast.show{opacity:1;transform:none}.footer{margin-top:30px;color:var(--muted);font-size:12px}
+    @media(max-width:900px){.hero{align-items:flex-start;flex-direction:column}.grid.two,.grid.three{grid-template-columns:1fr}.week-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:570px){.shell{padding:0 14px 24px}.hero{padding-top:28px}.week-grid{grid-template-columns:repeat(2,1fr)}.lesson-head{flex-direction:column}.form.two{grid-template-columns:1fr}nav{overflow:auto}.navbtn{white-space:nowrap}}
+    .bridge{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-bottom:18px;color:#4b6454;font-size:14px}
+    .bridge .action{font-size:14px;flex:none}
+    .grid>*,.week-grid>*,.form>*,.week{min-width:0}
+    .shell>nav{overflow:auto}.navbtn{white-space:nowrap}
+    .shell:not(.overview) .hero{padding:18px 0 0;border:none}
+    .shell:not(.overview) .hero h1,.shell:not(.overview) .hero p,.shell:not(.overview) .safety{display:none}
+    @media(max-width:650px){.shell>nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-block:6px;gap:2px}.bridge{flex-wrap:wrap}.week{padding:10px}.card{padding:14px}.toast{left:14px;right:14px}.navbtn{font-size:14px;padding:8px 2px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+<style>
+.lab-back{display:block;width:fit-content;max-width:100%;padding:11px 0 3px;margin-left:max(18px,calc((100% - 1120px)/2));font-size:14px;color:var(--ink);text-underline-offset:4px}
+.lab-back:focus-visible,button:focus-visible{outline:3px solid #996221;outline-offset:3px}
+</style>
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="transfer.css">
+<script src="transfer.js"></script>
+</head>
+<body>
+  <a class="lab-back" href="../index.html">← 网页实验室</a>
+  <div class="shell overview">
+    <header class="hero">
+      <div><div class="eyebrow">稳步学习　/　12 周课程与模拟实战</div><h1>从每周学习到每日练习</h1><p>按周读课和答题，去实战台做观察、模拟持仓、写每日复盘。</p></div>
+      <div class="safety"><strong>安全边界</strong><br>全程使用模拟资金。练习保存在当前浏览器，导出的进度包含周笔记。请勿填写真实财务信息。</div>
+    </header>
+    <nav aria-label="主导航"><button class="navbtn active" data-page="home">学习总览</button><button class="navbtn" data-page="course">12 周课程</button><button class="navbtn" data-page="practice">实战台</button><button class="navbtn" data-page="tools">课程速记</button><button class="navbtn" data-page="resources">权威资料</button><button class="navbtn" data-page="settings">隐私与设置</button></nav>
+    <main>
+      <section id="home" class="page active">
+        <div class="grid three">
+          <div class="card metric"><span class="small">课程进度</span><strong id="progressText">0%</strong><div class="bar"><i id="progressBar"></i></div></div>
+          <div class="card metric"><span class="small">本周</span><strong id="homeWeek">第 1 周</strong><span class="small" id="homeWeekName">风险与资金边界</span></div>
+          <div class="card metric"><span class="small">真实资金练习</span><strong id="moneyState">禁止</strong><span class="small" id="moneyHint">前 4 周为强制学习期</span></div>
+        </div>
+        <div class="grid two" style="margin-top:16px">
+          <div class="card"><h2>现在要做什么</h2><div id="nextAction" class="callout">先打开第 1 周，写下不会用于投资的钱。</div><div class="actions"><button class="action" data-go="course">进入本周</button><button class="action secondary" data-studio="home">今日任务</button><button class="action secondary" data-studio="sim">模拟持仓</button></div></div>
+          <aside class="card"><h2>学习原则</h2><ul class="list"><li>• 不借钱、不加杠杆、不因截图或热点决策。</li><li>• 先读官方资料，再做自己的记录。</li><li>• 模拟交易训练流程，不能证明真实能力。</li></ul></aside>
+        </div>
+      </section>
+
+      <section id="course" class="page">
+        <div class="grid two"><div><h2 style="margin:0">12 周学习地图</h2><p class="hint">每周都有目标、必读内容、通俗解释、任务、小测、记录表、完成条件和下一步。</p></div><div class="callout" id="courseGate">第 1–4 周：本站不提供任何真实资金练习入口。</div></div>
+        <div class="week-grid" id="weekGrid" style="margin-top:15px"></div>
+        <div class="card" id="lesson" style="margin-top:16px"></div>
+      </section>
+
+      <section id="practice" class="page">
+        <div class="bridge">
+          <span>实战台单独记录练习，课程完成度按周任务、笔记和小测计算。</span>
+          <button class="action secondary" data-go="course">回到本周课程</button>
+        </div>
+        <div id="practiceHost"></div>
+      </section>
+      <section id="tools" class="page">
+        <h2 style="margin-top:0">课程速记与错题</h2>
+        <div class="bridge"><span>在这里留简短记录。逐月模拟和详细研究卡片保存在实战台，两边的记录独立保存。</span>
+          <button class="action secondary" data-studio="sim">打开模拟持仓</button></div>
+        <div class="grid two">
+          <div class="card"><h3>基金观察</h3><p class="hint">记录一个产品并写出“不参与的理由”，避免被短期收益带着走。</p><div class="form two"><label>名称或简称<input id="fundName" placeholder="例如：某宽基 ETF" /></label><label>类型<select id="fundType"><option value="">选择类型</option><option>货币类</option><option>债券类</option><option>宽基指数</option><option>行业/主题</option><option>主动权益</option></select></label></div><label style="margin-top:10px">我暂不参与的理由<textarea id="fundReason" placeholder="例如：还没读产品资料概要；波动与自己的边界不匹配。"></textarea></label><div class="actions"><button class="action" id="saveFund">保存观察</button></div><div id="fundFeedback" class="feedback">不填金额，不给买卖结论。</div></div>
+          <div class="card"><h3>股票研究卡片</h3><p class="hint">把股票当作公司研究：只写业务、风险与待核实资料。</p><div class="form two"><label>公司名称<input id="stockName" placeholder="公司名称" /></label><label>所属行业<input id="stockIndustry" placeholder="行业" /></label></div><label style="margin-top:10px">它靠什么赚钱？<textarea id="stockBusiness" placeholder="用一句话描述业务模式。"></textarea></label><label style="margin-top:10px">主要风险 / 待核实问题<textarea id="stockRisk" placeholder="至少写三项风险或待核实问题。"></textarea></label><div class="actions"><button class="action" id="saveStock">保存卡片</button></div><div id="stockFeedback" class="feedback">研究卡片不构成任何买卖建议。</div></div>
+        </div>
+        <div class="grid two" style="margin-top:16px">
+          <div class="card"><h3>模拟交易日志</h3><p class="hint">虚拟额度默认 100,000，仅用来练习「理由—记录—复盘」；不连接行情或券商。</p><div class="form two"><label>模拟标的类型<select id="simAsset"><option>现金类</option><option>债券类</option><option>宽基指数类</option><option>行业主题类</option><option>个股研究仓</option></select></label><label>虚拟金额<input id="simAmount" type="number" min="100" step="100" placeholder="例如：5000" /></label></div><label style="margin-top:10px">模拟理由与风险<textarea id="simReason" placeholder="说明你的假设、风险和复盘点（至少 12 个字）。"></textarea></label><div class="actions"><button class="action" id="saveSim">记录模拟操作</button><button class="action danger" id="resetSim">清空模拟日志</button></div><div id="simFeedback" class="feedback">模拟结果不代表真实市场结果。</div></div>
+          <div class="card"><h3>错题解释</h3><p class="hint">答错不是扣分，是定位需要重看的概念。</p><div id="mistakes" class="empty">还没有错题。完成每周小测后会出现在这里。</div></div>
+        </div>
+        <div class="grid two" style="margin-top:16px"><div class="card"><h3>我的基金观察</h3><div class="scroll" id="fundTable"></div></div><div class="card"><h3>我的股票研究</h3><div class="scroll" id="stockTable"></div></div></div>
+        <div class="card" style="margin-top:16px"><h3>模拟记录</h3><div class="scroll" id="simTable"></div></div>
+      </section>
+
+      <section id="resources" class="page"><h2 style="margin-top:0">权威资料入口</h2><p class="hint">规则、正式数据和产品资料会变化。学习或填写卡片前，请核对最新原文。</p><div class="grid two resource"><div class="card"><h3>市场规则与投教</h3><ul class="list"><li><a href="https://edu.sse.com.cn/" target="_blank" rel="noopener">上海证券交易所投资者教育</a>：证券基础、风险教育、年报和 ETF 专题。</li><li><a href="https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml" target="_blank" rel="noopener">上交所交易规则（2026 年修订）</a>：遇到具体规则，以最新有效版本为准。</li><li><a href="https://www.csrc.gov.cn/" target="_blank" rel="noopener">中国证监会</a>：监管信息与投资者保护资料。</li></ul></div><div class="card"><h3>产品与公司信息</h3><ul class="list"><li>基金：优先阅读基金管理人官网披露的基金合同、招募说明书、产品资料概要与定期报告。</li><li><a href="https://www.cninfo.com.cn/" target="_blank" rel="noopener">巨潮资讯网</a>：查上市公司公告、定期报告和临时公告。</li><li>交易所官网：查市场规则与上市公司公告；不要把营销材料、群聊或收益截图当作正式信息。</li></ul></div></div><div class="card callout warn" style="margin-top:16px">本站链接只作学习资料入口，不展示实时行情，不抓取基金或股票价格，也不对任何产品给出结论。</div></section>
+
+      <section id="settings" class="page"><h2 style="margin-top:0">隐私与本地设置</h2><div class="grid two"><div class="card"><h3>模拟金额设置</h3><p class="hint">请使用虚构数字。本栏内容不会随课程进度导出，同一浏览器的其他使用者可能看到记录。</p><div class="form two"><label>示例应急资金<input id="emergency" inputmode="decimal" placeholder="仅填模拟金额" /></label><label>模拟练习上限<input id="riskCap" inputmode="decimal" placeholder="仅填模拟金额" /></label></div><label style="margin-top:10px">资金边界说明<textarea id="moneyNote" placeholder="例如：生活开支与应急资金不参与任何投资。"></textarea></label><div class="actions"><button class="action" id="savePrivate">只保存到此浏览器</button></div><div class="feedback">本站没有服务器账户、券商接口或真实交易功能。</div></div><div class="card"><h3>跨设备学习进度</h3>
+<p class="hint">导出已保存的课程、笔记、速记和模拟练习。导入前可核对差异，逐项选择冲突记录。金额设置和资金边界说明留在本机。</p>
+<div class="actions"><button class="action secondary" id="studyBackup">备份与恢复</button></div>
+<div class="feedback">数据保存在当前浏览器。换设备或清理网站数据前请先导出。</div></div></div><div class="card danger" style="margin-top:16px"><h3>清除课程数据</h3><p class="hint">清除本浏览器的课程进度、周笔记、速记和金额设置，保留实战台数据。此操作无法恢复。</p><button class="action danger" id="clearAll">清除课程数据</button></div></section>
+    </main>
+    <footer class="footer">教育与模拟练习工具，不构成投资、交易、税务或法律建议。市场有风险；任何真实参与前都应核对最新规则并独立判断。</footer>
+  </div>
+  <div id="toast" class="toast"></div>
+  <template id="practiceTemplate">
+  <style>
+    :host {
+      --bg: #f6f7f4;
+      --surface: #ffffff;
+      --surface-2: #eef3ef;
+      --line: #d9dfd8;
+      --text: #1e2a24;
+      --muted: #66736b;
+      --green: #1f7a5a;
+      --green-2: #dff1e9;
+      --amber: #a66b12;
+      --amber-2: #fff1d6;
+      --red: #b4473d;
+      --red-2: #fae4e1;
+      --blue: #2d6890;
+      --blue-2: #e2eef5;
+      --shadow: 0 10px 24px rgba(30, 42, 36, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    :host {
+      margin: 0;
+      min-height: 100%;
+      color: var(--text);
+      background: var(--bg);
+      font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    button {
+      border: 0;
+      cursor: pointer;
+    }
+
+    .app {
+      display: grid;
+      grid-template-columns: 236px minmax(0, 1fr);
+      min-height: 100vh;
+    }
+
+    .side {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      padding: 20px 14px;
+      background: #ffffff;
+      border-right: 1px solid var(--line);
+    }
+
+    .brand {
+      padding: 0 8px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .brand-sub {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .nav {
+      display: grid;
+      gap: 7px;
+      margin-top: 18px;
+    }
+
+    .nav button {
+      width: 100%;
+      min-height: 42px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      color: var(--text);
+      background: transparent;
+      text-align: left;
+    }
+
+    .nav button:hover {
+      background: var(--surface-2);
+    }
+
+    .nav button.active {
+      color: #ffffff;
+      background: var(--green);
+    }
+
+    .main {
+      min-width: 0;
+      padding: 24px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .title h1 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    .title p {
+      margin: 7px 0 0;
+      color: var(--muted);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 32px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      color: var(--green);
+      background: var(--green-2);
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .grid.two {
+      grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+    }
+
+    .grid.three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .panel {
+      min-width: 0;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .panel h2,
+    .panel h3 {
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+
+    .panel h2 {
+      font-size: 20px;
+    }
+
+    .panel h3 {
+      font-size: 16px;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .bar {
+      overflow: hidden;
+      width: 100%;
+      height: 12px;
+      border-radius: 999px;
+      background: #e5e9e5;
+    }
+
+    .bar span {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: var(--green);
+      transition: width 0.25s ease;
+    }
+
+    .task-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .check-row {
+      display: grid;
+      grid-template-columns: 22px minmax(0, 1fr);
+      gap: 10px;
+      align-items: start;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbfcfb;
+    }
+
+    .check-row input {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--green);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .btn {
+      min-height: 38px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      color: #ffffff;
+      background: var(--green);
+      font-weight: 700;
+    }
+
+    .btn.secondary {
+      color: var(--text);
+      border: 1px solid var(--line);
+      background: #ffffff;
+    }
+
+    .btn.warn {
+      color: var(--amber);
+      background: var(--amber-2);
+    }
+
+    .btn.danger {
+      color: var(--red);
+      background: var(--red-2);
+    }
+
+    .stat {
+      display: grid;
+      gap: 6px;
+      min-height: 104px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+
+    .stat strong {
+      font-size: 26px;
+      line-height: 1;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .tab {
+      min-height: 34px;
+      padding: 7px 10px;
+      border-radius: 8px;
+      color: var(--text);
+      border: 1px solid var(--line);
+      background: #ffffff;
+    }
+
+    .tab.active {
+      color: #ffffff;
+      border-color: var(--green);
+      background: var(--green);
+    }
+
+    .lesson-box {
+      display: grid;
+      gap: 12px;
+    }
+
+    .lesson-goal {
+      padding: 12px;
+      border-left: 4px solid var(--green);
+      border-radius: 8px;
+      background: var(--green-2);
+    }
+
+    .concepts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .concepts span {
+      padding: 5px 9px;
+      border-radius: 999px;
+      color: var(--blue);
+      background: var(--blue-2);
+      font-size: 13px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    label {
+      display: grid;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 40px;
+      padding: 9px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--text);
+      background: #ffffff;
+    }
+
+    textarea {
+      min-height: 96px;
+      resize: vertical;
+    }
+
+    .feedback {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #fbfcfb;
+    }
+
+    .feedback.good {
+      color: var(--green);
+      border-color: #a8d8c1;
+      background: var(--green-2);
+    }
+
+    .feedback.warn {
+      color: var(--amber);
+      border-color: #e6c891;
+      background: var(--amber-2);
+    }
+
+    .feedback.bad {
+      color: var(--red);
+      border-color: #e5aaa4;
+      background: var(--red-2);
+    }
+
+    .quiz-options {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .quiz-options button {
+      min-height: 42px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--text);
+      background: #ffffff;
+      text-align: left;
+    }
+
+    .quiz-options button.correct {
+      border-color: #9bd1b7;
+      background: var(--green-2);
+    }
+
+    .quiz-options button.wrong {
+      border-color: #e5aaa4;
+      background: var(--red-2);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #ffffff;
+      font-size: 14px;
+    }
+
+    th,
+    td {
+      padding: 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--muted);
+      background: #f1f4f1;
+      font-size: 13px;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+      border-radius: 8px;
+    }
+
+    .route {
+      display: grid;
+      gap: 10px;
+    }
+
+    .route-item {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr) auto;
+      gap: 12px;
+      align-items: center;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #ffffff;
+    }
+
+    .route-num {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      color: var(--green);
+      background: var(--green-2);
+      font-weight: 800;
+    }
+
+    .screen {
+      display: none;
+    }
+
+    .screen.active {
+      display: block;
+    }
+
+    .empty {
+      padding: 16px;
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+      color: var(--muted);
+      background: #fbfcfb;
+    }
+
+    .toast {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 20;
+      max-width: min(420px, calc(100vw - 36px));
+      padding: 12px 14px;
+      border-radius: 8px;
+      color: #ffffff;
+      background: var(--text);
+      box-shadow: var(--shadow);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .app {
+        grid-template-columns: 1fr;
+      }
+
+      .side {
+        position: static;
+        height: auto;
+        padding: 12px;
+      }
+
+      .brand {
+        padding-bottom: 12px;
+      }
+
+      .nav {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .nav button {
+        text-align: center;
+      }
+
+      .grid.two,
+      .grid.three,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .main {
+        padding: 16px;
+      }
+
+      .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .route-item {
+        grid-template-columns: 36px minmax(0, 1fr);
+      }
+
+      .route-item .pill {
+        grid-column: 1 / -1;
+        justify-self: start;
+      }
+    }
+
+    :host{display:block;--green:#19724f;--bg:#fbfaf6;--surface:#fffefb;--line:#dbe1d9;--green-2:#e1f2e8}
+    .app{display:block;min-height:0}
+    .side{position:static;height:auto;background:transparent;padding:0;border:0}
+    .brand{display:none}
+    .nav{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+    .nav button{min-height:36px;width:auto;font-weight:700;padding:6px 14px}
+    .main{padding:20px 0}
+    .title h1{font-size:24px}
+    .panel,.stat{background:var(--surface);min-width:0}
+    .grid,.grid>*{min-width:0}
+    .table-wrap{overflow:auto}
+    @media(max-width:650px){.nav{display:grid;grid-template-columns:repeat(4,1fr)}.nav button{padding:6px 2px;width:100%;text-align:center}}
+    @media(max-width:460px){.toast{left:14px;right:14px}}
+  </style>
+
+  <div class="app">
+    <aside class="side">
+      <div class="brand">
+        <h1 class="brand-title">投资学习实战台</h1>
+        <p class="brand-sub">先学会不亏大钱，再谈赚钱。</p>
+      </div>
+      <nav class="nav" aria-label="页面导航">
+        <button class="active" data-screen="home">今日</button>
+        <button data-screen="route">周任务</button>
+        <button data-screen="fund">基金</button>
+        <button data-screen="stock">股票</button>
+        <button data-screen="sim">模拟</button>
+        <button data-screen="quiz">小测</button>
+        <button data-screen="notes">记录</button>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <section class="screen active" id="home">
+        <div class="topbar">
+          <div class="title">
+            <h1>今天从三件小事开始</h1>
+            <p>每次只推进一小步：读懂、判断、记录。</p>
+          </div>
+          <span class="pill" id="todayStatus">第 1 周：安全边界</span>
+        </div>
+
+        <div class="grid three">
+          <div class="stat">
+            <span class="small">实战进度</span>
+            <strong id="progressText">0%</strong>
+            <div class="bar"><span id="progressBar"></span></div>
+          </div>
+          <div class="stat">
+            <span class="small">已完成任务</span>
+            <strong id="doneCount">0</strong>
+            <span class="small">完成后会自动保存</span>
+          </div>
+          <div class="stat">
+            <span class="small">模拟复盘清单</span>
+            <strong id="realMoneyState">禁止</strong>
+            <span class="small">先完成模拟和检查清单</span>
+          </div>
+        </div>
+
+        <div class="grid two" style="margin-top: 16px;">
+          <div class="panel">
+            <h2>今日任务</h2>
+            <p class="small">建议每天 30 到 60 分钟。完成就勾选，不需要追求速度。</p>
+            <div class="task-list" id="todayTasks"></div>
+            <div class="actions">
+              <button class="btn" data-goto="route">看学习路线</button>
+              <button class="btn secondary" data-goto="quiz">做 5 题小测</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>即时反馈</h2>
+            <div id="homeFeedback" class="feedback warn">先完成第一项任务。新手阶段最重要的是把不能碰的风险排除掉。</div>
+            <h3 style="margin-top: 16px;">今天不下单的理由</h3>
+            <textarea id="noTradeReason" placeholder="例如：我还没有写清楚风险；我还没有完成基金观察；我只是看到别人赚钱。"></textarea>
+            <div class="actions">
+              <button class="btn secondary" id="saveNoTrade">保存</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="route">
+        <div class="topbar">
+          <div class="title">
+            <h1>每周实战任务</h1>
+            <p>每周只抓一个重点，完成后再进入下一步。</p>
+          </div>
+          <span class="pill" id="routeDone">0 / 12 周</span>
+        </div>
+
+        <div class="panel">
+          <div class="tabs" id="weekTabs"></div>
+          <div class="lesson-box" id="weekDetail"></div>
+        </div>
+
+        <div class="panel" style="margin-top: 16px;">
+          <h2>完整路线</h2>
+          <div class="route" id="routeList"></div>
+        </div>
+      </section>
+
+      <section class="screen" id="fund">
+        <div class="topbar">
+          <div class="title">
+            <h1>基金观察</h1>
+            <p>先观察 10 只，不买。重点不是收益，而是你能不能解释它。</p>
+          </div>
+          <span class="pill" id="fundCount">0 条记录</span>
+        </div>
+
+        <div class="grid two">
+          <div class="panel">
+            <h2>新增基金观察</h2>
+            <div class="form-grid">
+              <label>基金名称<input id="fundName" placeholder="例如：某某沪深300ETF联接" /></label>
+              <label>基金类型
+                <select id="fundType">
+                  <option value="">请选择</option>
+                  <option>货币基金</option>
+                  <option>债券基金</option>
+                  <option>宽基指数基金</option>
+                  <option>行业或主题基金</option>
+                  <option>主动权益基金</option>
+                  <option>QDII 基金</option>
+                </select>
+              </label>
+              <label>风险等级<select id="fundRisk"><option value="">请选择</option><option>低</option><option>中低</option><option>中</option><option>中高</option><option>高</option></select></label>
+              <label>最大回撤<input id="fundDrawdown" placeholder="例如：-18%" /></label>
+            </div>
+            <label style="margin-top: 12px;">不买的理由<textarea id="fundNoBuy" placeholder="至少写一条：费用高、看不懂、波动太大、主题太集中等。"></textarea></label>
+            <div class="actions">
+              <button class="btn" id="addFund">保存观察</button>
+              <button class="btn secondary" id="clearFundForm">清空</button>
+            </div>
+            <div id="fundFeedback" class="feedback warn">填完后会告诉你这条观察是否合格。</div>
+          </div>
+
+          <div class="panel">
+            <h2>基金新手规则</h2>
+            <div class="task-list">
+              <label class="check-row"><input type="checkbox" data-check="fund_rule_type" /><span>先分清基金类型，再看收益。</span></label>
+              <label class="check-row"><input type="checkbox" data-check="fund_rule_fee" /><span>看管理费、托管费、销售服务费和赎回费。</span></label>
+              <label class="check-row"><input type="checkbox" data-check="fund_rule_drawdown" /><span>先看最大回撤，再看近一年收益。</span></label>
+              <label class="check-row"><input type="checkbox" data-check="fund_rule_nobuy" /><span>每只基金都必须写“不买的理由”。</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top: 16px;">
+          <h2>我的基金观察表</h2>
+          <div class="table-wrap" id="fundTable"></div>
+        </div>
+      </section>
+
+      <section class="screen" id="stock">
+        <div class="topbar">
+          <div class="title">
+            <h1>股票研究卡片</h1>
+            <p>股票不是代码，是一家公司的生意。</p>
+          </div>
+          <span class="pill" id="stockCount">0 张卡片</span>
+        </div>
+
+        <div class="grid two">
+          <div class="panel">
+            <h2>新增股票卡片</h2>
+            <div class="form-grid">
+              <label>公司名称<input id="stockName" placeholder="例如：贵州茅台" /></label>
+              <label>所属行业<input id="stockIndustry" placeholder="例如：白酒、银行、软件" /></label>
+              <label>靠什么赚钱<input id="stockBusiness" placeholder="一句话说明主营业务" /></label>
+              <label>最大可接受亏损<input id="stockLoss" placeholder="例如：-10%" /></label>
+            </div>
+            <label style="margin-top: 12px;">三个主要风险<textarea id="stockRisks" placeholder="例如：需求下滑；竞争加剧；估值过高。"></textarea></label>
+            <label style="margin-top: 12px;">卖出条件<textarea id="stockSell" placeholder="例如：买入逻辑失效；财报明显恶化；仓位超过上限。"></textarea></label>
+            <div class="actions">
+              <button class="btn" id="addStock">保存卡片</button>
+              <button class="btn secondary" id="clearStockForm">清空</button>
+            </div>
+            <div id="stockFeedback" class="feedback warn">能说清业务、风险和卖出条件，才算一张合格卡片。</div>
+          </div>
+
+          <div class="panel">
+            <h2>研究质量反馈</h2>
+            <div id="stockQuality" class="feedback warn">先保存一张卡片。</div>
+            <h3 style="margin-top: 16px;">最小研究标准</h3>
+            <div class="task-list">
+              <label class="check-row"><input type="checkbox" data-check="stock_rule_business" /><span>我能用一句话说清公司靠什么赚钱。</span></label>
+              <label class="check-row"><input type="checkbox" data-check="stock_rule_cashflow" /><span>我会去看利润和经营现金流是否匹配。</span></label>
+              <label class="check-row"><input type="checkbox" data-check="stock_rule_sell" /><span>买入前先写卖出条件。</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top: 16px;">
+          <h2>我的股票研究卡片</h2>
+          <div class="table-wrap" id="stockTable"></div>
+        </div>
+      </section>
+
+      <section class="screen" id="sim">
+        <div class="topbar">
+          <div class="title">
+            <h1>模拟交易</h1>
+            <p>这里用虚拟资金练流程，不连接真实市场。</p>
+          </div>
+          <span class="pill" id="portfolioValue">100000</span>
+        </div>
+
+        <div class="grid two">
+          <div class="panel">
+            <h2>做一笔模拟交易</h2>
+            <div class="form-grid">
+              <label>标的<select id="simAsset"><option>货币基金</option><option>债券基金</option><option>宽基指数基金</option><option>行业或主题基金</option><option>个股模拟仓</option></select></label>
+              <label>金额<input id="simAmount" type="number" min="100" step="100" placeholder="例如：5000" /></label>
+            </div>
+            <label style="margin-top: 12px;">交易理由<textarea id="simReason" placeholder="写清楚为什么模拟买入。没有理由，就不记录。"></textarea></label>
+            <div class="actions">
+              <button class="btn" id="buySim">模拟买入</button>
+              <button class="btn secondary" id="runMonth">模拟一个月</button>
+              <button class="btn danger" id="resetSim">重置模拟账户</button>
+            </div>
+            <div id="simFeedback" class="feedback warn">先做一笔有理由的模拟交易。</div>
+          </div>
+
+          <div class="panel">
+            <h2>账户状态</h2>
+            <div class="grid three">
+              <div class="stat"><span class="small">现金</span><strong id="cashText">100000</strong></div>
+              <div class="stat"><span class="small">持仓</span><strong id="holdingText">0</strong></div>
+              <div class="stat"><span class="small">模拟收益</span><strong id="returnText">0%</strong></div>
+            </div>
+            <div id="riskFeedback" class="feedback warn">权益仓位超过 50% 前，先完成基金和股票基础学习。</div>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top: 16px;">
+          <h2>模拟持仓</h2>
+          <div class="table-wrap" id="holdingTable"></div>
+        </div>
+
+        <div class="panel" style="margin-top: 16px;">
+          <h2>模拟交易日志</h2>
+          <div class="table-wrap" id="simLog"></div>
+        </div>
+      </section>
+
+      <section class="screen" id="quiz">
+        <div class="topbar">
+          <div class="title">
+            <h1>5 题小测</h1>
+            <p>答错会直接显示原因，比刷视频更容易发现盲区。</p>
+          </div>
+          <span class="pill" id="quizScore">0 / 5</span>
+        </div>
+
+        <div class="grid two">
+          <div class="panel">
+            <h2 id="quizTitle">第 1 题</h2>
+            <p id="quizQuestion"></p>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div id="quizFeedback" class="feedback warn">请选择一个答案。</div>
+            <div class="actions">
+              <button class="btn secondary" id="prevQuestion">上一题</button>
+              <button class="btn" id="nextQuestion">下一题</button>
+              <button class="btn secondary" id="restartQuiz">重新开始</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>错题提示</h2>
+            <div id="quizReview" class="empty">做题后这里会显示需要补的概念。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen" id="notes">
+        <div class="topbar">
+          <div class="title">
+            <h1>每日记录</h1>
+            <p>把冲动写下来，很多错误会在下单前消失。</p>
+          </div>
+          <span class="pill">自动保存在本机浏览器</span>
+        </div>
+
+        <div class="grid two">
+          <div class="panel">
+            <h2>今天学了什么</h2>
+            <textarea id="learnedToday" placeholder="写 3 句话即可。"></textarea>
+            <h2 style="margin-top: 16px;">还没懂的问题</h2>
+            <textarea id="openQuestions" placeholder="例如：为什么亏 20% 要涨 25% 才回本？"></textarea>
+            <div class="actions">
+              <button class="btn" id="saveNotes">保存记录</button>
+              <button class="btn secondary" id="exportNotes">导出文字</button>
+            </div>
+            <div id="notesFeedback" class="feedback warn">保存后会显示时间。</div>
+          </div>
+
+          <div class="panel">
+            <h2>真实交易前检查</h2>
+            <div class="task-list" id="realChecks"></div>
+            <div id="realFeedback" class="feedback bad">当前不建议使用真实资金。</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+    </template>
+  <script>
+  function mountPractice(host,courseWeek) {
+    const root=host.attachShadow({mode:"open"});
+    root.append(document.getElementById("practiceTemplate").content.cloneNode(true));
+
+    const storeKey = "curforever.web-lab.practice.v1";
+    const initialState = {
+      checks: {},
+      selectedWeek: 0,
+      funds: [],
+      stocks: [],
+      quiz: { index: 0, answers: {} },
+      notes: {
+        noTradeReason: "",
+        learnedToday: "",
+        openQuestions: "",
+        savedAt: ""
+      },
+      portfolio: {
+        cash: 100000,
+        initial: 100000,
+        holdings: [],
+        logs: [],
+        month: 0
+      }
+    };
+
+    const weeks = [
+      {
+        title: "安全边界",
+        goal: "先知道哪些钱不能投，哪些工具不能碰。",
+        concepts: ["应急资金", "不借钱投资", "不碰杠杆"],
+        tasks: ["读完安全边界", "写出可承受亏损", "连续 3 天不下单只记录"]
+      },
+      {
+        title: "投资数学",
+        goal: "理解收益率、年化、复利和最大回撤。",
+        concepts: ["复利", "最大回撤", "仓位"],
+        tasks: ["算出亏 20% 后回本涨幅", "跑一次收益回撤练习", "解释仓位为什么重要"]
+      },
+      {
+        title: "基金是什么",
+        goal: "分清货币、债券、指数、主动和海外基金。",
+        concepts: ["基金净值", "基金类型", "风险等级"],
+        tasks: ["观察 10 只基金", "每只写不买理由", "不看排行榜做决定"]
+      },
+      {
+        title: "指数和费用",
+        goal: "知道同一指数基金也会有不同体验。",
+        concepts: ["指数", "跟踪误差", "费率"],
+        tasks: ["比较 3 只同类指数基金", "记录管理费和托管费", "看最大回撤"]
+      },
+      {
+        title: "债券和低风险",
+        goal: "理解低风险不等于无风险。",
+        concepts: ["利率", "信用风险", "久期"],
+        tasks: ["区分货币基金和债券基金", "写出债基可能亏损原因", "记录流动性限制"]
+      },
+      {
+        title: "股票市场",
+        goal: "知道股票交易流程和基本市场规则。",
+        concepts: ["股票", "交易规则", "信息披露"],
+        tasks: ["找 5 家熟悉公司", "只观察不买", "写一张研究卡片"]
+      },
+      {
+        title: "财务报表",
+        goal: "看懂营收、利润和现金流的基本关系。",
+        concepts: ["营收", "净利润", "经营现金流"],
+        tasks: ["读一家公司年报摘要", "记录 3 年营收", "比较利润和现金流"]
+      },
+      {
+        title: "估值和生意",
+        goal: "理解好公司和好价格是两件事。",
+        concepts: ["PE", "PB", "ROE"],
+        tasks: ["比较 3 家同行", "写出估值贵或便宜的理由", "写反面观点"]
+      },
+      {
+        title: "建立策略",
+        goal: "把想买改成有规则地买。",
+        concepts: ["买入条件", "卖出条件", "止错"],
+        tasks: ["写 500 字以内策略", "设置仓位上限", "写复盘周期"]
+      },
+      {
+        title: "模拟交易",
+        goal: "练流程，不追求赚钱。",
+        concepts: ["模拟仓", "交易日志", "情绪记录"],
+        tasks: ["完成 10 笔模拟记录", "每笔先写理由", "每周复盘一次"]
+      },
+      {
+        title: "组合和再平衡",
+        goal: "从单个产品转向整体组合。",
+        concepts: ["资产配置", "再平衡", "相关性"],
+        tasks: ["设计模拟组合", "设置再平衡规则", "检查单一标的占比"]
+      },
+      {
+        title: "总复盘",
+        goal: "决定是否继续模拟或只做小额真实练习。",
+        concepts: ["复盘", "行为错误", "模拟复盘"],
+        tasks: ["写 3 个常犯错误", "完成真实交易前检查", "决定是否继续模拟"]
+      }
+    ];
+
+    const todayTaskIds = ["today_safety", "today_money", "today_quiz"];
+    const todayTasks = [
+      "读完安全边界，记住不借钱、不杠杆、不听消息下单。",
+      "写下自己的应急资金、可投资资金和最大可承受亏损。",
+      "完成 5 题小测，找出今天最不懂的概念。"
+    ];
+
+    const realCheckItems = [
+      ["real_emergency", "我已经留出 3 到 6 个月生活费。"],
+      ["real_no_debt", "我没有用借来的钱投资。"],
+      ["real_understand", "我能解释自己要买的是什么。"],
+      ["real_risk", "我知道最坏可能亏多少。"],
+      ["real_plan", "我写下了买入理由、卖出条件和止错条件。"],
+      ["real_sim", "我已经完成至少 20 笔模拟记录。"]
+    ];
+
+    const quiz = [
+      {
+        q: "同学在群里说某只基金最近涨得很好，你第一步应该做什么？",
+        options: ["先查基金类型、风险、费用和回撤", "马上少买一点试试", "看评论区大家怎么说", "等它再涨一天确认趋势"],
+        answer: 0,
+        explain: "先理解产品，再谈收益。排行榜和讨论区不能替代风险检查。"
+      },
+      {
+        q: "亏损 20% 后，要涨多少才能回本？",
+        options: ["20%", "25%", "30%", "40%"],
+        answer: 1,
+        explain: "从 100 跌到 80，再从 80 回到 100，需要上涨 25%。"
+      },
+      {
+        q: "货币基金、债券基金、股票基金中，通常波动最大的是哪类？",
+        options: ["货币基金", "债券基金", "股票基金", "都一样"],
+        answer: 2,
+        explain: "股票基金主要投股票，权益资产波动通常更大。"
+      },
+      {
+        q: "买股票前，下面哪一项最像合格理由？",
+        options: ["它已经跌了很多", "短视频说有内幕", "我理解公司业务、风险和卖出条件", "同学已经赚了"],
+        answer: 2,
+        explain: "合格理由必须能解释业务、风险、估值和退出条件。"
+      },
+      {
+        q: "新手阶段最适合先做什么？",
+        options: ["满仓试一次", "先模拟交易并记录复盘", "借钱增加本金", "每天追热点"],
+        answer: 1,
+        explain: "模拟交易能训练流程和情绪控制，不会让真实资金承受试错成本。"
+      }
+    ];
+
+    const monthlyReturns = {
+      "货币基金": [0.0018, 0.0015, 0.0017, 0.0014],
+      "债券基金": [0.006, -0.004, 0.008, 0.002],
+      "宽基指数基金": [0.028, -0.035, 0.018, 0.042],
+      "行业或主题基金": [0.065, -0.082, 0.044, -0.031],
+      "个股模拟仓": [0.09, -0.12, 0.055, -0.07]
+    };
+
+    let state = loadState();
+
+    function loadState() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(storeKey));
+        return merge(structuredClone(initialState), saved || {});
+      } catch {
+        return structuredClone(initialState);
+      }
+    }
+
+    function merge(base, extra) {
+      const result = Array.isArray(base) ? [...base] : { ...base };
+      for (const key in extra) {
+        if (extra[key] && typeof extra[key] === "object" && !Array.isArray(extra[key]) && base[key]) {
+          result[key] = merge(base[key], extra[key]);
+        } else {
+          result[key] = extra[key];
+        }
+      }
+      return result;
+    }
+
+    function saveState() {
+      localStorage.setItem(storeKey, JSON.stringify(state));
+      renderAll();
+    }
+
+    function money(value) {
+      return Math.round(value).toLocaleString("zh-CN");
+    }
+
+    function pct(value) {
+      return `${(value * 100).toFixed(2)}%`;
+    }
+
+    function toast(text) {
+      const el = root.getElementById("toast");
+      el.textContent = text;
+      el.classList.add("show");
+      setTimeout(() => el.classList.remove("show"), 1800);
+    }
+
+    function setScreen(id) {
+      root.querySelectorAll(".screen").forEach((screen) => screen.classList.toggle("active", screen.id === id));
+      root.querySelectorAll(".nav button").forEach(btn=>{btn.classList.toggle("active",btn.dataset.screen===id);btn.setAttribute("aria-pressed",String(btn.dataset.screen===id))});
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function bindNavigation() {
+      root.querySelectorAll("[data-screen]").forEach((btn) => btn.addEventListener("click", () => setScreen(btn.dataset.screen)));
+      root.querySelectorAll("[data-goto]").forEach((btn) => btn.addEventListener("click", () => setScreen(btn.dataset.goto)));
+    }
+
+    function bindChecks() {
+      root.addEventListener("change", (event) => {
+        const input = event.target;
+        if (!input.matches("input[type='checkbox'][data-check]")) return;
+        state.checks[input.dataset.check] = input.checked;
+        saveState();
+      });
+    }
+
+    function completedCount() {
+      return Object.values(state.checks).filter(Boolean).length + state.funds.length + state.stocks.length + Object.keys(state.quiz.answers).length + state.portfolio.logs.length;
+    }
+
+    function totalUnits() {
+      return 12 + todayTasks.length + realCheckItems.length + 7 + 5 + 10;
+    }
+
+    function renderProgress() {
+      const done = completedCount();
+      const percent = Math.min(100, Math.round((done / totalUnits()) * 100));
+      root.getElementById("progressText").textContent = `${percent}%`;
+      root.getElementById("progressBar").style.width = `${percent}%`;
+      root.getElementById("doneCount").textContent = done;
+      const realReady = courseWeek() >= 4 && realCheckItems.every(([id]) => state.checks[id]) && state.portfolio.logs.length >= 20;
+      root.getElementById("realMoneyState").textContent = realReady ? "已完成" : "练习中";
+      root.getElementById("realMoneyState").style.color = realReady ? "var(--green)" : "var(--red)";
+    }
+
+    function renderToday() {
+      const box = root.getElementById("todayTasks");
+      box.innerHTML = todayTasks.map((task, index) => {
+        const id = todayTaskIds[index];
+        return `<label class="check-row"><input type="checkbox" data-check="${id}" ${state.checks[id] ? "checked" : ""} /><span>${task}</span></label>`;
+      }).join("");
+      root.getElementById("noTradeReason").value = state.notes.noTradeReason || "";
+      const done = todayTaskIds.filter((id) => state.checks[id]).length;
+      const feedback = root.getElementById("homeFeedback");
+      if (done === 0) {
+        feedback.className = "feedback warn";
+        feedback.textContent = "先完成第一项任务。新手阶段最重要的是把不能碰的风险排除掉。";
+      } else if (done < todayTaskIds.length) {
+        feedback.className = "feedback warn";
+        feedback.textContent = `已完成 ${done} 项。继续保持只学习、不下单的节奏。`;
+      } else {
+        feedback.className = "feedback good";
+        feedback.textContent = "今日任务完成。今天最好的操作就是没有冲动下单。";
+      }
+    }
+
+    function renderRoute() {
+      const tabs = root.getElementById("weekTabs");
+      tabs.innerHTML = weeks.map((week, index) => `<button class="tab ${state.selectedWeek === index ? "active" : ""}" data-week="${index}">${index + 1}</button>`).join("");
+      tabs.querySelectorAll("[data-week]").forEach((btn) => btn.addEventListener("click", () => {
+        state.selectedWeek = Number(btn.dataset.week);
+        saveState();
+      }));
+
+      const week = weeks[state.selectedWeek];
+      const weekId = `week_${state.selectedWeek + 1}`;
+      root.getElementById("weekDetail").innerHTML = `
+        <div>
+          <h2>第 ${state.selectedWeek + 1} 周：${week.title}</h2>
+          <div class="lesson-goal">${week.goal}</div>
+        </div>
+        <div class="concepts">${week.concepts.map((item) => `<span>${item}</span>`).join("")}</div>
+        <div class="task-list">
+          ${week.tasks.map((task, i) => `<label class="check-row"><input type="checkbox" data-check="${weekId}_task_${i}" ${state.checks[`${weekId}_task_${i}`] ? "checked" : ""} /><span>${task}</span></label>`).join("")}
+          <label class="check-row"><input type="checkbox" data-check="${weekId}" ${state.checks[weekId] ? "checked" : ""} /><span>我已经完成本周，可以进入下一周。</span></label>
+        </div>
+      `;
+
+      const doneWeeks = weeks.filter((_, index) => state.checks[`week_${index + 1}`]).length;
+      root.getElementById("routeDone").textContent = `${doneWeeks} / 12 周`;
+      root.getElementById("routeList").innerHTML = weeks.map((item, index) => `
+        <div class="route-item">
+          <div class="route-num">${index + 1}</div>
+          <div><strong>${item.title}</strong><div class="small">${item.goal}</div></div>
+          <span class="pill">${state.checks[`week_${index + 1}`] ? "完成" : "未完成"}</span>
+        </div>
+      `).join("");
+    }
+
+    function renderFunds() {
+      root.querySelectorAll("[data-check^='fund_rule']").forEach((input) => input.checked = Boolean(state.checks[input.dataset.check]));
+      root.getElementById("fundCount").textContent = `${state.funds.length} 条记录`;
+      const table = root.getElementById("fundTable");
+      if (!state.funds.length) {
+        table.innerHTML = `<div class="empty">还没有记录。先观察，不购买。</div>`;
+        return;
+      }
+      table.innerHTML = `
+        <table>
+          <thead><tr><th>名称</th><th>类型</th><th>风险</th><th>回撤</th><th>不买理由</th></tr></thead>
+          <tbody>${state.funds.map((fund) => `<tr><td>${escapeHtml(fund.name)}</td><td>${escapeHtml(fund.type)}</td><td>${escapeHtml(fund.risk)}</td><td>${escapeHtml(fund.drawdown)}</td><td>${escapeHtml(fund.noBuy)}</td></tr>`).join("")}</tbody>
+        </table>
+      `;
+    }
+
+    function renderStocks() {
+      root.querySelectorAll("[data-check^='stock_rule']").forEach((input) => input.checked = Boolean(state.checks[input.dataset.check]));
+      root.getElementById("stockCount").textContent = `${state.stocks.length} 张卡片`;
+      const quality = root.getElementById("stockQuality");
+      if (!state.stocks.length) {
+        quality.className = "feedback warn";
+        quality.textContent = "先保存一张卡片。";
+      } else {
+        const latest = state.stocks[state.stocks.length - 1];
+        const riskCount = latest.risks.split(/[;；,，\n]/).map((x) => x.trim()).filter(Boolean).length;
+        if (riskCount >= 3 && latest.sell.length >= 8) {
+          quality.className = "feedback good";
+          quality.textContent = "最近一张卡片合格：业务、风险、卖出条件都有记录。";
+        } else {
+          quality.className = "feedback warn";
+          quality.textContent = "最近一张卡片还不够完整：至少写 3 个风险，并补充卖出条件。";
+        }
+      }
+
+      const table = root.getElementById("stockTable");
+      if (!state.stocks.length) {
+        table.innerHTML = `<div class="empty">还没有卡片。先从你熟悉的公司开始。</div>`;
+        return;
+      }
+      table.innerHTML = `
+        <table>
+          <thead><tr><th>公司</th><th>行业</th><th>业务</th><th>风险</th><th>卖出条件</th></tr></thead>
+          <tbody>${state.stocks.map((stock) => `<tr><td>${escapeHtml(stock.name)}</td><td>${escapeHtml(stock.industry)}</td><td>${escapeHtml(stock.business)}</td><td>${escapeHtml(stock.risks)}</td><td>${escapeHtml(stock.sell)}</td></tr>`).join("")}</tbody>
+        </table>
+      `;
+    }
+
+    function renderQuiz() {
+      const current = quiz[state.quiz.index];
+      const answered = Object.keys(state.quiz.answers).length;
+      const score = quiz.reduce((sum, _, index) => sum + (state.quiz.answers[index] === quiz[index].answer ? 1 : 0), 0);
+      root.getElementById("quizScore").textContent = `${score} / ${quiz.length}`;
+      root.getElementById("quizTitle").textContent = `第 ${state.quiz.index + 1} 题`;
+      root.getElementById("quizQuestion").textContent = current.q;
+      const selected = state.quiz.answers[state.quiz.index];
+      root.getElementById("quizOptions").innerHTML = current.options.map((option, index) => {
+        let cls = "";
+        if (selected !== undefined) {
+          if (index === current.answer) cls = "correct";
+          else if (index === selected) cls = "wrong";
+        }
+        return `<button class="${cls}" data-answer="${index}">${option}</button>`;
+      }).join("");
+      root.querySelectorAll("[data-answer]").forEach((btn) => btn.addEventListener("click", () => {
+        state.quiz.answers[state.quiz.index] = Number(btn.dataset.answer);
+        saveState();
+      }));
+      const feedback = root.getElementById("quizFeedback");
+      if (selected === undefined) {
+        feedback.className = "feedback warn";
+        feedback.textContent = "请选择一个答案。";
+      } else if (selected === current.answer) {
+        feedback.className = "feedback good";
+        feedback.textContent = `答对了。${current.explain}`;
+      } else {
+        feedback.className = "feedback bad";
+        feedback.textContent = `这题需要重看。${current.explain}`;
+      }
+      const wrong = quiz.map((item, index) => ({ item, index })).filter(({ item, index }) => state.quiz.answers[index] !== undefined && state.quiz.answers[index] !== item.answer);
+      root.getElementById("quizReview").innerHTML = wrong.length
+        ? wrong.map(({ item, index }) => `<div class="feedback bad" style="margin-top: 0; margin-bottom: 10px;">第 ${index + 1} 题：${item.explain}</div>`).join("")
+        : answered ? `<div class="feedback good">目前没有错题。</div>` : "做题后这里会显示需要补的概念。";
+    }
+
+    function renderPortfolio() {
+      const p = state.portfolio;
+      const holdingValue = p.holdings.reduce((sum, h) => sum + h.value, 0);
+      const total = p.cash + holdingValue;
+      const totalReturn = total / p.initial - 1;
+      root.getElementById("portfolioValue").textContent = `总资产 ${money(total)}`;
+      root.getElementById("cashText").textContent = money(p.cash);
+      root.getElementById("holdingText").textContent = money(holdingValue);
+      root.getElementById("returnText").textContent = pct(totalReturn);
+      root.getElementById("returnText").style.color = totalReturn >= 0 ? "var(--green)" : "var(--red)";
+
+      const equity = p.holdings.filter((h) => ["宽基指数基金", "行业或主题基金", "个股模拟仓"].includes(h.asset)).reduce((sum, h) => sum + h.value, 0);
+      const equityRatio = total ? equity / total : 0;
+      const risk = root.getElementById("riskFeedback");
+      if (equityRatio > 0.5) {
+        risk.className = "feedback bad";
+        risk.textContent = `权益仓位 ${(equityRatio * 100).toFixed(1)}%，对新手偏高。先降低模拟仓位或补完基础学习。`;
+      } else if (p.logs.length >= 10) {
+        risk.className = "feedback good";
+        risk.textContent = "你已经有一定模拟记录。继续复盘，不要急着转真实资金。";
+      } else {
+        risk.className = "feedback warn";
+        risk.textContent = "权益仓位超过 50% 前，先完成基金和股票基础学习。";
+      }
+
+      const holdingTable = root.getElementById("holdingTable");
+      holdingTable.innerHTML = p.holdings.length ? `
+        <table>
+          <thead><tr><th>标的</th><th>成本</th><th>当前值</th><th>收益</th></tr></thead>
+          <tbody>${p.holdings.map((h) => `<tr><td>${escapeHtml(h.asset)}</td><td>${money(h.cost)}</td><td>${money(h.value)}</td><td>${pct(h.value / h.cost - 1)}</td></tr>`).join("")}</tbody>
+        </table>
+      ` : `<div class="empty">还没有持仓。先做一笔有理由的模拟买入。</div>`;
+
+      const log = root.getElementById("simLog");
+      log.innerHTML = p.logs.length ? `
+        <table>
+          <thead><tr><th>时间</th><th>动作</th><th>标的</th><th>金额</th><th>理由或结果</th></tr></thead>
+          <tbody>${p.logs.slice().reverse().map((item) => `<tr><td>${escapeHtml(item.time)}</td><td>${escapeHtml(item.action)}</td><td>${escapeHtml(item.asset)}</td><td>${money(item.amount)}</td><td>${escapeHtml(item.note)}</td></tr>`).join("")}</tbody>
+        </table>
+      ` : `<div class="empty">交易日志为空。</div>`;
+    }
+
+    function renderNotes() {
+      root.getElementById("learnedToday").value = state.notes.learnedToday || "";
+      root.getElementById("openQuestions").value = state.notes.openQuestions || "";
+      const feedback = root.getElementById("notesFeedback");
+      if (state.notes.savedAt) {
+        feedback.className = "feedback good";
+        feedback.textContent = `上次保存：${state.notes.savedAt}`;
+      } else {
+        feedback.className = "feedback warn";
+        feedback.textContent = "保存后会显示时间。";
+      }
+
+      const box = root.getElementById("realChecks");
+      box.innerHTML = realCheckItems.map(([id, text]) => `<label class="check-row"><input type="checkbox" data-check="${id}" ${state.checks[id] ? "checked" : ""} /><span>${text}</span></label>`).join("");
+      const done = realCheckItems.filter(([id]) => state.checks[id]).length;
+      const real = root.getElementById("realFeedback");
+      if (courseWeek() >= 4 && done === realCheckItems.length && state.portfolio.logs.length >= 20) {
+        real.className = "feedback good";
+        real.textContent = "检查清单已完成。此处只做模拟与复盘。";
+      } else {
+        real.className = "feedback bad";
+        real.textContent = `仅供模拟练习。检查项 ${done}/${realCheckItems.length}，模拟记录 ${state.portfolio.logs.length}/20。`;
+      }
+    }
+
+    function renderAll() {
+      renderProgress();
+      renderToday();
+      renderRoute();
+      renderFunds();
+      renderStocks();
+      renderQuiz();
+      renderPortfolio();
+      renderNotes();
+    }
+
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, (char) => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      }[char]));
+    }
+
+    function nowText() {
+      return new Date().toLocaleString("zh-CN", { hour12: false });
+    }
+
+    function bindForms() {
+      root.getElementById("saveNoTrade").addEventListener("click", () => {
+        state.notes.noTradeReason = root.getElementById("noTradeReason").value.trim();
+        saveState();
+        toast("已保存今天不下单的理由。");
+      });
+
+      root.getElementById("addFund").addEventListener("click", () => {
+        const fund = {
+          name: root.getElementById("fundName").value.trim(),
+          type: root.getElementById("fundType").value,
+          risk: root.getElementById("fundRisk").value,
+          drawdown: root.getElementById("fundDrawdown").value.trim(),
+          noBuy: root.getElementById("fundNoBuy").value.trim()
+        };
+        const feedback = root.getElementById("fundFeedback");
+        if (!fund.name || !fund.type || !fund.risk || !fund.noBuy) {
+          feedback.className = "feedback bad";
+          feedback.textContent = "还不合格：名称、类型、风险等级和不买理由都要填写。";
+          return;
+        }
+        state.funds.push(fund);
+        saveState();
+        feedback.className = "feedback good";
+        feedback.textContent = "已保存。你是在观察，不是在被排行榜带着买。";
+        clearFundForm();
+      });
+
+      root.getElementById("clearFundForm").addEventListener("click", clearFundForm);
+
+      root.getElementById("addStock").addEventListener("click", () => {
+        const stock = {
+          name: root.getElementById("stockName").value.trim(),
+          industry: root.getElementById("stockIndustry").value.trim(),
+          business: root.getElementById("stockBusiness").value.trim(),
+          loss: root.getElementById("stockLoss").value.trim(),
+          risks: root.getElementById("stockRisks").value.trim(),
+          sell: root.getElementById("stockSell").value.trim()
+        };
+        const feedback = root.getElementById("stockFeedback");
+        if (!stock.name || !stock.industry || !stock.business || !stock.risks || !stock.sell) {
+          feedback.className = "feedback bad";
+          feedback.textContent = "还不合格：公司、行业、业务、风险和卖出条件都要填写。";
+          return;
+        }
+        state.stocks.push(stock);
+        saveState();
+        feedback.className = "feedback good";
+        feedback.textContent = "已保存。研究卡片比临时消息更可靠。";
+        clearStockForm();
+      });
+
+      root.getElementById("clearStockForm").addEventListener("click", clearStockForm);
+
+      root.getElementById("buySim").addEventListener("click", () => {
+        const asset = root.getElementById("simAsset").value;
+        const amount = Number(root.getElementById("simAmount").value);
+        const reason = root.getElementById("simReason").value.trim();
+        const feedback = root.getElementById("simFeedback");
+        if (!amount || amount < 100 || amount > state.portfolio.cash) {
+          feedback.className = "feedback bad";
+          feedback.textContent = "金额不合格：至少 100，且不能超过现金。";
+          return;
+        }
+        if (reason.length < 8) {
+          feedback.className = "feedback bad";
+          feedback.textContent = "理由太短。模拟交易也必须先写清楚为什么买。";
+          return;
+        }
+        state.portfolio.cash -= amount;
+        state.portfolio.holdings.push({ asset, cost: amount, value: amount });
+        state.portfolio.logs.push({ time: nowText(), action: "买入", asset, amount, note: reason });
+        saveState();
+        feedback.className = "feedback good";
+        feedback.textContent = "模拟买入已记录。后面看的是复盘，不是单笔输赢。";
+        root.getElementById("simAmount").value = "";
+        root.getElementById("simReason").value = "";
+      });
+
+      root.getElementById("runMonth").addEventListener("click", () => {
+        const p = state.portfolio;
+        if (!p.holdings.length) {
+          const feedback = root.getElementById("simFeedback");
+          feedback.className = "feedback warn";
+          feedback.textContent = "还没有持仓，先做一笔模拟买入。";
+          return;
+        }
+        p.month += 1;
+        let note = [];
+        p.holdings = p.holdings.map((h) => {
+          const returns = monthlyReturns[h.asset];
+          const r = returns[(p.month - 1) % returns.length];
+          note.push(`${escapeHtml(h.asset)} ${pct(r)}`);
+          return { ...h, value: h.value * (1 + r) };
+        });
+        const totalMove = p.holdings.reduce((sum, h) => sum + h.value, 0);
+        p.logs.push({ time: nowText(), action: `第 ${p.month} 月`, asset: "全部持仓", amount: totalMove, note: note.join("；") });
+        saveState();
+        const feedback = root.getElementById("simFeedback");
+        feedback.className = "feedback good";
+        feedback.textContent = "已模拟一个月。注意看仓位和回撤，不只看赚没赚钱。";
+      });
+
+      root.getElementById("resetSim").addEventListener("click", () => {
+        if (!confirm("确认重置实战台的虚拟持仓与交易日志？")) return;
+        state.portfolio = structuredClone(initialState.portfolio);
+        saveState();
+        toast("模拟账户已重置。");
+      });
+
+      root.getElementById("prevQuestion").addEventListener("click", () => {
+        state.quiz.index = Math.max(0, state.quiz.index - 1);
+        saveState();
+      });
+      root.getElementById("nextQuestion").addEventListener("click", () => {
+        state.quiz.index = Math.min(quiz.length - 1, state.quiz.index + 1);
+        saveState();
+      });
+      root.getElementById("restartQuiz").addEventListener("click", () => {
+        state.quiz = structuredClone(initialState.quiz);
+        saveState();
+      });
+
+      root.getElementById("saveNotes").addEventListener("click", () => {
+        state.notes.learnedToday = root.getElementById("learnedToday").value.trim();
+        state.notes.openQuestions = root.getElementById("openQuestions").value.trim();
+        state.notes.savedAt = nowText();
+        saveState();
+        toast("每日记录已保存。");
+      });
+
+      root.getElementById("exportNotes").addEventListener("click", () => {
+        const text = [
+          "每日学习记录",
+          `保存时间：${nowText()}`,
+          "",
+          "今天学了什么：",
+          root.getElementById("learnedToday").value.trim(),
+          "",
+          "还没懂的问题：",
+          root.getElementById("openQuestions").value.trim(),
+          "",
+          "今天不下单的理由：",
+          state.notes.noTradeReason || ""
+        ].join("\n");
+        navigator.clipboard?.writeText(text).then(() => toast("已复制到剪贴板。")).catch(() => {
+          const area = root.getElementById("learnedToday");
+          area.value = text;
+          toast("浏览器不允许复制，已放到文本框里。");
+        });
+      });
+    }
+
+    function clearFundForm() {
+      ["fundName", "fundType", "fundRisk", "fundDrawdown", "fundNoBuy"].forEach((id) => root.getElementById(id).value = "");
+    }
+
+    function clearStockForm() {
+      ["stockName", "stockIndustry", "stockBusiness", "stockLoss", "stockRisks", "stockSell"].forEach((id) => root.getElementById(id).value = "");
+    }
+
+    bindNavigation();
+    bindChecks();
+    bindForms();
+    renderAll();
+
+    return function show(screen) {
+      renderProgress();
+      if (screen === "route") { state.selectedWeek=courseWeek(); renderRoute(); }
+      if (screen) setScreen(screen);
+    };
+  }
+  </script>
+  <script>
+  const STORE='curforever.web-lab.lessons.v2';
+  const weeks=[
+    {t:'风险与资金边界',g:'先确认哪些钱绝不能进入投资范围，并建立“先不做”的规则。',r:'可在权威资料页打开上交所投教，阅读风险教育专题。',e:'投资不是把闲钱都投入，而是先把生活、债务、应急和情绪风险隔开。能不犯大错，才有继续学习的机会。',tasks:['写下三类绝不用于投资的钱','记录自己不碰借贷和杠杆的承诺','完成本周小测'],q:'面对朋友晒收益，最稳妥的第一步是什么？',ops:['立刻跟随买入','先写下不交易原因并核对信息','借钱增加本金'],a:1,x:'收益截图不能说明风险、成本或适配性。先暂停、核对和记录。',done:'三项任务全部勾选，并完成资金边界记录。',next:'进入第 2 周，理解收益为何不能只看数字。'},
+    {t:'投资数学',g:'读懂收益、复利、回撤和波动的基本关系。',r:'上交所投教基础课程中与投资数学和风险相关的内容。',e:'涨 10% 后跌 10% 并不会回到原点。回撤、费用和时间，都会改变最后结果。',tasks:['用自己的话解释“回撤”','写出复利和单期收益的区别','完成本周小测'],q:'资产先跌 20%，要回到原点约需上涨多少？',ops:['20%','25%','40%'],a:1,x:'从 80 回到 100 需要增加 25%，这说明回撤管理很重要。',done:'完成三项任务和一条本周笔记。',next:'进入第 3 周，开始分辨不同基金的风险来源。'},
+    {t:'基金类型',g:'按底层资产和风险特征区分基金，而不是只看名称或排名。',r:'基金管理人官网的产品资料概要；上交所投教 ETF 专题。',e:'基金是一个包装，里面可能是现金类资产、债券或股票。名称相近，风险不一定相同。',tasks:['观察 3 类不同基金','为每类写一个风险来源','完成本周小测'],q:'判断基金风险时，首先应看什么？',ops:['近一周排名','底层资产和产品资料','社交平台热度'],a:1,x:'先看基金投向、风险等级、费用与资料，再谈短期表现。',done:'至少完成一条合格的基金观察。',next:'进入第 4 周，学习指数、费用和跟踪误差。'},
+    {t:'指数基金与费用',g:'理解指数、跟踪和费用如何长期影响体验。',r:'基金合同、招募说明书、产品资料概要中的费用与投资范围。',e:'指数基金不是“无风险”，它是按规则跟随一个指数。费用和跟踪偏离会在时间中累积。',tasks:['找出一份产品资料中的费用项目','解释“跟踪”不是保证收益','完成本周小测'],q:'费用信息最应从哪里核对？',ops:['群聊截图','基金合同与产品资料概要','单一自媒体视频'],a:1,x:'正式文件会说明费用、风险和投资范围；营销内容不能替代原文。',done:'完成费用核对记录与小测。',next:'第 5 周开始仍以学习和模拟为主，先认识低风险不等于无风险。'},
+    {t:'债券和低风险资产',g:'认识利率、信用和流动性风险，不把“低风险”误读成“保本”。',r:'上交所投教债券专题；产品合同和风险揭示书。',e:'债券和现金类产品通常波动较小，但仍可能有利率、信用、流动性或净值波动风险。',tasks:['列出三种债券相关风险','比较现金类与债券类的差别','完成本周小测'],q:'“低风险”最合理的理解是？',ops:['一定不会亏损','风险来源较少或波动可能较低，但仍要读资料','适合把全部资金放入'],a:1,x:'低风险不是无风险，更不能替代应急资金和生活现金流安排。',done:'完成风险清单和小测。',next:'进入第 6 周，理解股票市场的基础结构。'},
+    {t:'股票市场基础',g:'知道股票代表什么，理解市场规则需要以交易所最新文件为准。',r:'上交所投资者教育；交易所最新有效交易规则。',e:'股票代表对一家公司权益的参与，不是一个会自动上涨的代码。规则、风险和信息披露都很重要。',tasks:['用一句话解释股票代表什么','打开交易所规则入口确认更新时间','完成本周小测'],q:'股票研究的正确起点是？',ops:['寻找下一个热点','理解公司生意与市场规则','跟随所谓内幕'],a:1,x:'研究从公司、信息披露和规则开始，而不是从传言开始。',done:'完成三项任务和资料核对。',next:'进入第 7 周，学习从财报看公司。'},
+    {t:'财务报表',g:'初步认识利润表、资产负债表和现金流量表。',r:'巨潮资讯网的上市公司定期报告；上交所年报专题。',e:'利润告诉你账面赚不赚钱，现金流告诉你现金是否跟得上，资产负债表显示家底和负担。',tasks:['找到一份年报目录','写下三张报表各回答的问题','完成本周小测'],q:'判断利润质量时，哪项值得同时观察？',ops:['经营现金流','股吧热度','单日涨跌幅'],a:0,x:'利润与经营现金流是否匹配，是理解经营质量的重要线索之一。',done:'完成年报阅读笔记与小测。',next:'进入第 8 周，学习估值和生意之间的关系。'},
+    {t:'估值和生意',g:'把“好公司”和“好价格”分开思考，承认估值有不确定性。',r:'上市公司公告、年报，以及实战台的股票研究卡片。',e:'业务质量、增长、竞争和价格是不同问题。任何单一指标都不能给出完整结论。',tasks:['为一家公司写业务模式','列出 3 个待核实风险','完成本周小测'],q:'估值指标最适合如何使用？',ops:['单独决定买卖','结合业务、风险、周期和信息披露理解','只和历史最高点比较'],a:1,x:'指标是提问工具，不是自动下单按钮；需要结合完整背景。',done:'保存一张含风险问题的研究卡片。',next:'进入第 9 周，把判断写成可复盘的模拟策略。'},
+    {t:'模拟策略',g:'把假设、边界和复盘点写下来，不用情绪替代计划。',r:'实战台的模拟交易日志和复盘记录。',e:'策略不是预测涨跌，而是先写清楚：依据是什么、风险是什么、何时回看和如何承认看错。',tasks:['写一条模拟假设','写一条风险边界','完成本周小测'],q:'模拟策略最少应包含什么？',ops:['一个涨跌预测','依据、风险和复盘条件','别人推荐的标的'],a:1,x:'可复盘的策略必须保留理由、风险和检验方式。',done:'完成一条模拟策略记录与小测。',next:'进入第 10 周，用虚拟数据练习记录。'},
+    {t:'模拟交易',g:'用虚拟资金训练记录和复盘，而不是追求虚拟收益。',r:'本站模拟日志；交易所投教模拟交易相关材料。',e:'模拟不会复制真实情绪和执行成本，但能帮助你发现理由是否含糊、记录是否缺失。',tasks:['完成 3 条模拟日志','给每条补一个风险点','完成本周小测'],q:'模拟交易最有价值的产出是？',ops:['虚拟收益截图','可回看的决策记录','更频繁地下单'],a:1,x:'重点是流程和复盘质量，不是虚拟账户排名。',done:'至少有 3 条完整模拟日志。',next:'进入第 11 周，认识资产组合和集中风险。'},
+    {t:'资产组合',g:'理解分散、相关性和仓位边界；不把单一判断当成全部答案。',r:'实战台的模拟持仓表，以及基金和公司的正式资料。',e:'组合不是把产品堆在一起。相似资产可能会一起波动，分散也不能消除市场风险。',tasks:['列出可能高度相关的两类资产','写出一个集中风险例子','完成本周小测'],q:'分散配置意味着？',ops:['保证不亏损','降低单一风险暴露，但不能消除所有风险','买得越多越好'],a:1,x:'分散是风险管理方法，不是收益保证，也不等于无条件增加品种。',done:'完成组合风险笔记与小测。',next:'进入第 12 周，做完整复盘。'},
+    {t:'总复盘',g:'回看 12 周：哪些懂了、哪些仍不懂，以及未来如何继续只做可承受的学习。',r:'所有周记录、错题解释与模拟日志。',e:'复盘不是给自己打分，而是找出下一次如何更慢一点、更清楚一点、更少受情绪影响。',tasks:['回看所有错题','写下三条长期规则','完成总复盘小测'],q:'完成 12 周后最合适的状态是？',ops:['开始追逐更快收益','保留学习、核对与复盘习惯','认为已经不需要风险管理'],a:1,x:'课程结束只是形成流程的开始；不确定性和风险管理会一直存在。',done:'完成总复盘记录与所有小测。',next:'保持周期性学习与复盘；本站仍不提供具体交易建议。'}
+  ];
+  const blank={active:0,checks:{},notes:{},answers:{},funds:[],stocks:[],sim:[],private:{emergency:'',riskCap:'',note:''}};
+  let state=load();
+  function load(){try{return {...structuredClone(blank),...JSON.parse(localStorage.getItem(STORE)||'{}')}}catch{return structuredClone(blank)}}
+  function save(){localStorage.setItem(STORE,JSON.stringify(state));render()}
+  function esc(v){return String(v||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]))}
+  function toast(s){const el=document.getElementById('toast');el.textContent=s;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1800)}
+  const practiceLinks=[['home','今日任务'],['quiz','基础小测'],['fund','基金观察'],['fund','基金观察'],['fund','基金观察'],['stock','股票研究'],['stock','股票研究'],['stock','股票研究'],['notes','写下计划'],['sim','按月模拟'],['sim','持仓复盘'],['notes','记录心得']];
+  let openPractice;
+  function page(id,screen){
+    if (id==='practice') {
+      openPractice ??= mountPractice(document.getElementById('practiceHost'),()=>state.active);
+      openPractice(screen);
+    }
+    document.querySelector('.shell').classList.toggle('overview',id==='home');
+    document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===id));
+    document.querySelectorAll('.navbtn').forEach(x=>{
+      const current=x.dataset.page===id;
+      x.classList.toggle('active',current);
+      x.setAttribute('aria-pressed',String(current));
+      if(current)x.scrollIntoView({inline:'nearest',block:'nearest',behavior:'instant'});
+    });
+    window.scrollTo({top:0,behavior:'instant'});
+  }
+  document.querySelectorAll('[data-studio]').forEach(b=>b.onclick=()=>page('practice',b.dataset.studio));
+  function isWeekDone(i){const w=weeks[i];return w.tasks.every((_,n)=>state.checks[`${i}-${n}`])&&state.notes[i]?.trim()&&state.answers[i]!==undefined}
+  function progress(){return Math.round(weeks.filter((_,i)=>isWeekDone(i)).length/weeks.length*100)}
+  function renderHome(){const p=progress(),w=weeks[state.active],locked=state.active<4;document.getElementById('progressText').textContent=p+'%';document.getElementById('progressBar').style.width=p+'%';document.getElementById('homeWeek').textContent='第 '+(state.active+1)+' 周';document.getElementById('homeWeekName').textContent=w.t;document.getElementById('moneyState').textContent=locked?'禁止':'本站不提供';document.getElementById('moneyState').style.color=locked?'var(--red)':'var(--green)';document.getElementById('moneyHint').textContent=locked?'前 4 周为强制学习期':'全程不连接真实交易';document.getElementById('nextAction').textContent=isWeekDone(state.active)?'本周完成：'+w.next:'本周目标：'+w.g}
+  function renderCourse(){const grid=document.getElementById('weekGrid');grid.innerHTML=weeks.map((w,i)=>`<button class="week ${i===state.active?'active':''}" data-week="${i}"><span class="n">WEEK ${String(i+1).padStart(2,'0')}</span><strong>${w.t}</strong><span class="tag ${isWeekDone(i)?'done':''}">${isWeekDone(i)?'已完成':i<4?'真实资金锁定':'学习中'}</span></button>`).join('');grid.querySelectorAll('[data-week]').forEach(b=>b.onclick=()=>{state.active=+b.dataset.week;save()});const i=state.active,w=weeks[i],note=state.notes[i]||'',answer=state.answers[i],locked=i<4;document.getElementById('lesson').innerHTML=`<div class="lesson-head"><div><div class="eyebrow">WEEK ${String(i+1).padStart(2,'0')}</div><h2>${w.t}</h2></div><span class="tag ${locked?'lock':'done'}">${locked?'前四周：禁止真实资金练习':'仅限学习与模拟'}</span></div><div class="section-title">本周目标</div><div class="callout">${w.g}</div><div class="actions"><button class="action" id="weeklyPractice">本周实战 · ${practiceLinks[i][1]}</button><button class="action secondary" id="weeklyTools">速记与错题</button></div><div class="section-title">必读内容</div><p>${w.r}</p><div class="section-title">通俗解释</div><p>${w.e}</p><div class="grid two"><div><div class="section-title">任务</div><div class="list">${w.tasks.map((t,n)=>`<label class="check"><input type="checkbox" data-task="${n}" ${state.checks[`${i}-${n}`]?'checked':''}/><span>${t}</span></label>`).join('')}</div></div><div><div class="section-title">记录表</div><label>我本周理解了什么 / 还要核对什么<textarea id="weekNote" placeholder="写下自己的话；不写具体买卖计划。">${esc(note)}</textarea></label><div class="actions"><button class="action secondary" id="saveWeekNote">保存本周记录</button></div></div></div><div class="section-title">小测</div><h3>${w.q}</h3><div class="quiz-options" id="quizOptions">${w.ops.map((o,n)=>`<button data-answer="${n}" class="${answer!==undefined?(n===w.a?'right':n===answer?'wrong':''):''}">${String.fromCharCode(65+n)}. ${o}</button>`).join('')}</div><div class="feedback ${answer===undefined?'':answer===w.a?'good':'bad'}" id="quizFeedback">${answer===undefined?'请选择一个答案。':answer===w.a?'答对了。'+w.x:'需要重看：'+w.x}</div><div class="grid two" style="margin-top:16px"><div class="callout"><strong>完成条件：</strong>${w.done}</div><div class="callout warn"><strong>下一步：</strong>${isWeekDone(i)?w.next:'完成任务、记录和小测后，再进入下一步。'}</div></div>`;document.getElementById('weeklyPractice').onclick=()=>page('practice',practiceLinks[i][0]);document.getElementById('weeklyTools').onclick=()=>page('tools');document.querySelectorAll('[data-task]').forEach(x=>x.onchange=()=>{state.checks[`${i}-${x.dataset.task}`]=x.checked;save()});document.getElementById('saveWeekNote').onclick=()=>{state.notes[i]=document.getElementById('weekNote').value.trim();save();toast('本周记录已保存在此浏览器。')};document.querySelectorAll('[data-answer]').forEach(x=>x.onclick=()=>{state.answers[i]=+x.dataset.answer;save()})}
+  function table(rows,heads){return rows.length?`<table><thead><tr>${heads.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table>`:'<div class="empty">还没有记录。</div>'}
+  function renderTools(){document.getElementById('fundTable').innerHTML=table(state.funds.map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.type)}</td><td>${esc(x.reason)}</td></tr>`),['名称','类型','暂不参与的理由']);document.getElementById('stockTable').innerHTML=table(state.stocks.map(x=>`<tr><td>${esc(x.name)}</td><td>${esc(x.industry)}</td><td>${esc(x.business)}</td><td>${esc(x.risk)}</td></tr>`),['公司','行业','业务','风险 / 待核实']);document.getElementById('simTable').innerHTML=table(state.sim.slice().reverse().map(x=>`<tr><td>${esc(x.time)}</td><td>${esc(x.asset)}</td><td>${esc(x.amount)}</td><td>${esc(x.reason)}</td></tr>`),['记录时间','虚拟类型','虚拟金额','理由与风险']);const wrong=weeks.map((w,i)=>({w,i})).filter(({w,i})=>state.answers[i]!==undefined&&state.answers[i]!==w.a);document.getElementById('mistakes').className=wrong.length?'':'empty';document.getElementById('mistakes').innerHTML=wrong.length?wrong.map(({w,i})=>`<div class="feedback bad"><strong>第 ${i+1} 周 · ${w.t}</strong><br>${w.x}</div>`).join(''):'还没有错题。完成每周小测后会出现在这里。'}
+  function renderSettings(){document.getElementById('emergency').value=state.private.emergency||'';document.getElementById('riskCap').value=state.private.riskCap||'';document.getElementById('moneyNote').value=state.private.note||''}
+  function render(){renderHome();renderCourse();renderTools();renderSettings()}
+  document.querySelectorAll('.navbtn').forEach(b=>b.onclick=()=>page(b.dataset.page));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>page(b.dataset.go));
+  document.getElementById('saveFund').onclick=()=>{const x={name:fundName.value.trim(),type:fundType.value,reason:fundReason.value.trim()};if(!x.name||!x.type||x.reason.length<8){fundFeedback.className='feedback bad';fundFeedback.textContent='请填名称、类型和至少 8 个字的不参与理由。';return}state.funds.push(x);save();fundName.value=fundReason.value='';fundType.value='';fundFeedback.className='feedback good';fundFeedback.textContent='已保存为观察记录，不含金额或交易建议。'};
+  document.getElementById('saveStock').onclick=()=>{const x={name:stockName.value.trim(),industry:stockIndustry.value.trim(),business:stockBusiness.value.trim(),risk:stockRisk.value.trim()};if(!x.name||!x.industry||!x.business||x.risk.length<12){stockFeedback.className='feedback bad';stockFeedback.textContent='请补全公司、行业、业务和至少 12 个字的风险问题。';return}state.stocks.push(x);save();stockName.value=stockIndustry.value=stockBusiness.value=stockRisk.value='';stockFeedback.className='feedback good';stockFeedback.textContent='研究卡片已保存；请以正式公告和年报继续核对。'};
+  document.getElementById('saveSim').onclick=()=>{const x={asset:simAsset.value,amount:simAmount.value.trim(),reason:simReason.value.trim(),time:new Date().toLocaleString('zh-CN',{hour12:false})};if(!x.amount||!Number.isFinite(+x.amount)||+x.amount<100||x.reason.length<12){simFeedback.className='feedback bad';simFeedback.textContent='虚拟金额至少 100，理由与风险至少 12 个字。';return}state.sim.push(x);save();simAmount.value=simReason.value='';simFeedback.className='feedback good';simFeedback.textContent='模拟日志已保存。下次复盘请检验原始假设，而不是只看结果。'};
+  document.getElementById('resetSim').onclick=()=>{if(confirm('确定清空所有模拟记录？')){state.sim=[];save();toast('模拟记录已清空。')}};
+  document.getElementById('savePrivate').onclick=()=>{state.private={emergency:emergency.value.trim(),riskCap:riskCap.value.trim(),note:moneyNote.value.trim()};save();toast('金额与边界说明仅保存到当前浏览器。')};
+  function readLessons(d) {
+    const map = x=>x && typeof x==='object' && !Array.isArray(x);
+    if(!map(d)||d.version!==1||!Number.isInteger(d.active)||d.active<0||d.active>=weeks.length)throw Error('版本或周次');
+    const {checks,notes,answers,active}=d;
+    if(![checks,notes,answers].every(map))throw Error('格式');
+    for(const [k,v] of Object.entries(checks)){
+      const parts=k.match(/^(0|[1-9][0-9]*)-(0|[1-9][0-9]*)$/);
+      if(!parts||!weeks[+parts[1]]?.tasks[+parts[2]]||typeof v!=='boolean')throw Error('任务');
+    }
+    const week=k=>/^(0|[1-9][0-9]*)$/.test(k)&&Number(k)<weeks.length;
+    for(const [k,v] of Object.entries(notes))if(!week(k)||typeof v!=='string')throw Error('笔记');
+    for(const [k,v] of Object.entries(answers))if(!week(k)||!Number.isInteger(v)||v<0||v>=weeks[+k].ops.length)throw Error('选项');
+    return {checks,notes,answers,active};
+  }
+  function setupStudyBackup() {
+  const {register, assert, string, fields, map, list, equal} = LocalTransfer;
+  const practiceDefault = {
+    checks:{}, selectedWeek:0, funds:[], stocks:[], quiz:{index:0,answers:{}},
+    notes:{noTradeReason:'',learnedToday:'',openQuestions:'',savedAt:''},
+    portfolio:{cash:100000,initial:100000,holdings:[],logs:[],month:0}
+  };
+  const select = ([lessons,practice]) => {
+    const {active,checks,notes,answers,funds,stocks,sim} = lessons || structuredClone(blank);
+    return {lessons:{active,checks,notes,answers,funds,stocks,sim}, practice:practice || structuredClone(practiceDefault)};
+  };
+  const range = (v,n) => Number.isInteger(v) && v >= 0 && v < n;
+  const records = (rows, names) => list(rows,x => fields(x,names) && Object.values(x).every(v => string(v)));
+  const n = Number.isFinite;
+  function validate(model) {
+    assert(fields(model,'lessons practice'));
+    const {lessons:l,practice:p} = model;
+    assert(fields(l,'active checks notes answers funds stocks sim'));
+    readLessons({...l,version:1});
+    assert(records(l.funds,'name type reason') && records(l.stocks,'name industry business risk')
+      && records(l.sim,'asset amount reason time') && l.sim.every(row => n(Number(row.amount)) && Number(row.amount)>=100));
+    assert(fields(p,'checks selectedWeek funds stocks quiz notes portfolio') && range(p.selectedWeek,12));
+    assert(map(p.checks) && Object.entries(p.checks).every(([k,v]) => /^[a-zA-Z0-9_-]{1,80}$/.test(k) && typeof v === 'boolean'));
+    assert(records(p.funds,'name type risk drawdown noBuy') && records(p.stocks,'name industry business loss risks sell'));
+    assert(fields(p.quiz,'index answers') && range(p.quiz.index,5) && map(p.quiz.answers)
+      && Object.entries(p.quiz.answers).every(([k,v]) => /^[0-4]$/.test(k) && range(v,[3,4,4,4,4][Number(k)])));
+    assert(fields(p.notes,'noTradeReason learnedToday openQuestions savedAt') && Object.values(p.notes).every(x => string(x)));
+    const f = p.portfolio;
+    assert(fields(f,'cash initial holdings logs month') && f.initial===100000 && n(f.cash) && f.cash>=0
+      && f.cash<=f.initial && Number.isSafeInteger(f.month) && f.month>=0);
+    assert(list(f.holdings, h => fields(h,'asset cost value') && ['货币基金','债券基金','宽基指数基金','行业或主题基金','个股模拟仓'].includes(h.asset)
+      && n(h.cost) && h.cost>=100 && n(h.value) && h.value>=0));
+    assert(Math.abs(f.holdings.reduce((sum,h) => sum+h.cost,f.cash)-f.initial) < 0.01);
+    assert(list(f.logs, row => fields(row,'time action asset amount note') && n(row.amount)
+      && [row.time,row.action,row.asset,row.note].every(v => string(v))));
+  }
+  function describe(v) {
+    if (Array.isArray(v)) return v.map((r,i) => (i+1)+' · '+Object.values(r).filter(Boolean).join(' / ')).join('\n');
+    const amounts = v.holdings.map(h=>h.asset+' · 成本 '+h.cost+'，当前 '+h.value.toFixed(2));
+    const notes = v.logs.map(l=>[l.time,l.action,l.asset,l.amount.toFixed(2),l.note].join(' / '));
+    return ['模拟余额 '+v.cash.toFixed(2)+' 元 · 第 '+v.month+' 月',...amounts,'共 '+v.logs.length+' 条记录',...notes].join('\n');
+  }
+  function merge(next, input, d) {
+    const l = next.lessons, p = next.practice, x = input.lessons, q = input.practice;
+    function recordBook(title, local, other, key, empty = []) {
+      if (equal(other[key],empty) || equal(local[key],other[key])) return;
+      if (equal(local[key], empty)) {
+        local[key] = other[key];
+        d.add(title,Array.isArray(other[key]) ? other[key].length : 1);
+      } else d.decide(title + '（整组保留）',local[key],other[key],v => {local[key]=v;},describe);
+    }
+    const week = k => '第 '+(Number(k)+1)+' 周';
+    d.unionChecks('课程任务',l.checks,x.checks);
+    d.notes('课程笔记',l.notes,x.notes,week);
+    d.notes('自测答案',l.answers,x.answers,week);
+    if (x.active>l.active) { l.active=x.active; d.add('学习周次向前推进'); }
+    recordBook('基金速记',l,x,'funds');
+    recordBook('股票速记',l,x,'stocks');
+    recordBook('模拟速记',l,x,'sim');
+    d.unionChecks('实战台清单',p.checks,q.checks);
+    d.notes('实战台测验',p.quiz.answers,q.quiz.answers,k => '第 '+(Number(k)+1)+' 题');
+    const labels = {noTradeReason:'不交易的理由',learnedToday:'今天的收获',openQuestions:'待解决的问题'};
+    for (const key of Object.keys(labels)) {
+      if (!q.notes[key] || p.notes[key]===q.notes[key]) continue;
+      const change = v => { p.notes[key] = v; p.notes.savedAt = q.notes.savedAt; };
+      if (!p.notes[key]) { change(q.notes[key]); d.add(labels[key]); }
+      else d.decide(labels[key],p.notes[key],q.notes[key],change);
+    }
+    recordBook('实战台基金',p,q,'funds');
+    recordBook('实战台股票',p,q,'stocks');
+    recordBook('实战台模拟账户与日志',p,q,'portfolio',practiceDefault.portfolio);
+    for (const [left,right,k,label] of [[p,q,'selectedWeek','实战台周次'],[p.quiz,q.quiz,'index','测验进度']]) {
+      if (right[k]>left[k]) { left[k]=right[k]; d.add(label+'向前推进'); }
+    }
+  }
+  const transfer = register({
+    id:'steady-study', title:'稳步学习',
+    scope:'包含已保存的课程进度、周记、测验、速记及实战台的笔记与模拟账户。金额设置和资金边界说明留在本机。请先保存正在编辑的内容。',
+    keys:[STORE,'curforever.web-lab.practice.v1'], select, validate, merge,
+    restore:(raw,now) => {
+      const keep=now[0]?.private || blank.private;
+      const saved=raw[0]===null ? null : JSON.parse(raw[0]);
+      if (!LocalTransfer.equal(keep,saved?.private||blank.private)) raw[0]=JSON.stringify({...saved||blank,private:keep});
+      return raw;
+    },
+    prepare:({lessons,practice},[local]) => [{...structuredClone(blank),...local,...lessons},practice]
+  });
+  document.getElementById('studyBackup').onclick = transfer.open;
+}
+setupStudyBackup();
+
+document.getElementById('clearAll').onclick=()=>{if(confirm('清除课程、速记和金额设置？实战台记录保留。此操作无法恢复。')){localStorage.removeItem(STORE);state=structuredClone(blank);save();toast('课程数据已清除。')}};
+  render();
+  if (location.hash==='#practice') page('practice','home');
+  </script>
+</body>
+</html>
