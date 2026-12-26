@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer"><title>网页实验室 · curforever</title><meta name="description" content="挑一条周末路线，或在家做一节模拟练习。">
+<meta name="referrer" content="no-referrer"><title>网页实验室 · curforever</title><meta name="description" content="逛上海，看户型，做一节模拟练习。">
 <style>
 :root{color-scheme:light dark;--ink:#2f1d2a;--sub:#6c5462;--paper:#fcf9f4;--line:#dacbd0;--berry:#822c50;--green:#344d48;--tag:#f3e8e8;--card:#f4dadd;--fg:#37182f;--action:#491e3b;--label:#fff9ef;--hint:#69344b}
 @media(prefers-color-scheme:dark){:root{--ink:#fcf2ea;--sub:#d8c5ce;--line:#533e4a;--paper:#211820;--berry:#fca8bf;--tag:#3a2734;--card:#432239;--fg:#ffefec;--action:#ffc4d2;--label:#421933;--hint:#ffcbcc}}
@@ -30,11 +30,24 @@ footer{border-top:1px solid var(--line);color:var(--sub);font-size:13px;gap:14px
 @media(max-width:930px){.more{gap:24px}.thumb{width:64px}.item{gap:14px}.item h2{font-size:20px}.title{align-items:start;flex-direction:column;gap:6px}.copy{padding:25px 8px 25px 27px}}
 @media(max-width:720px){header{padding:18px 0 16px}.brand{font-size:20px}.brand svg{width:30px;height:30px}.title{margin:26px 0 18px}.title p{font-size:14px}.lead{display:flex;flex-direction:column-reverse;border-radius:17px}.copy{padding:14px 23px 23px}.illustration{height:clamp(164px,50vw,272px)}.illustration:after{background:linear-gradient(0deg,var(--card),transparent 12%)}.eyebrow{font-size:12px}.copy h2{margin:6px 0}.copy p{font-size:15px;max-width:none;line-height:1.7}.go{margin-top:17px;padding:10px 18px;font-size:15px}.more{grid-auto-flow:row;margin-top:20px;gap:0}.item{padding:21px 0;gap:13px}.item p{font-size:14px}.item h2{font-size:19px}.thumb{width:58px;border-radius:12px}.item .arrow{width:21px}footer{margin-top:0;align-items:start}footer a{white-space:nowrap}}
 @media(max-width:356px){.thumb{width:44px}.item{gap:10px}.item h2{font-size:17px}.bar{font-size:13px}.brand{font-size:18px;gap:7px}.copy{padding:13px 16px 18px}}
+.featured{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.featured .lead{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+.featured .illustration{grid-row:1;aspect-ratio:700/388;height:auto}
+.featured .illustration:after{background:none}
+.featured .copy{display:flex;flex-direction:column;align-self:stretch;padding:clamp(24px,2.45vw,34px) clamp(26px,2.8vw,40px) clamp(27px,2.7vw,38px)}
+.featured .copy h2{font-size:clamp(29px,3.1vw,40px);margin:8px 0}
+.featured .copy p{margin-bottom:22px;max-width:26em;line-height:1.75}
+.featured .go{margin-top:auto}
+.residence{--card:#dfeae0;--fg:#123c33;--action:#19483e;--label:#f6f8f2;--hint:#31554a}
+.residence .illustration{background:#ebeee8}
+.residence img{display:block;width:100%;height:100%;object-fit:contain;transform:scale(1.24)}
+@media(prefers-color-scheme:dark){.residence{--card:#243f38;--fg:#e4f5ec;--action:#bcdfca;--label:#173c33;--hint:#bfdbcd}}
+@media(max-width:720px){.featured{grid-template-columns:1fr;gap:22px}.featured .copy{padding:20px 23px 24px}.featured .copy p{max-width:none;margin-bottom:16px}.featured .copy h2{margin:5px 0 7px}}
 </style><link rel="icon" type="image/svg+xml" href="./favicon.svg">
 </head>
 <body><div class="shell"><header><div class="brand"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path fill="currentColor" d="M1 1h38v38H1z" rx="10"/><g stroke="var(--paper)" fill="none" stroke-width="3.6" stroke-linejoin="round"><path d="M22 11a10 10 0 1 0 0 18M31 10h-2q-6 0-6 6v14m-6-11h14"/></g></svg>curforever</div><a class="bar" href="https://github.com/curforever" rel="noreferrer" target="_blank">GitHub 主页 ↗</a></header>
-<main><div class="title"><h1>网页实验室</h1><p>挑一条周末路线，或在家做一节模拟练习。</p></div>
-<a class="lead" href="../weekend-explorer/shanghai/index.html"><div class="copy"><div class="eyebrow">周末探索 · 上海</div>
+<main><div class="title"><h1>网页实验室</h1><p>逛上海，看户型，做一节模拟练习。</p></div>
+<div class="featured"><a class="lead" href="../weekend-explorer/shanghai/index.html"><div class="copy"><div class="eyebrow">周末探索 · 上海</div>
 <h2>上海出门签</h2><p>从 100 个精选地点里抽一站。看实拍，查玩法和预算，把想去的地方收进清单。</p><span class="go">抽一张出门签 <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
 <div class="illustration" aria-hidden="true"><svg preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 414" fill="none" aria-hidden="true">
 <defs>
@@ -105,5 +118,9 @@ footer{border-top:1px solid var(--line);color:var(--sub);font-size:13px;gap:14px
 <path d="M535 371h59l-12 6h-39zM552 369v-11h21v11Z" fill="#6e3e61"/>
 </svg>
 </div></a>
+<a class="lead residence" href="../future-home/"><div class="copy"><div class="eyebrow">空间设计 · 3D 漫游</div>
+<h2>未来之家</h2><p>转一转户型，推开厨房的玻璃门，看看日落后双人电竞房的灯光。</p><span class="go">走进未来之家 <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></div>
+<div class="illustration" aria-hidden="true"><img src="future-home.webp" alt="" fetchpriority="high"></div>
+</a></div>
 <div class="more"><a class="item" href="../weekend-explorer/routes/index.html"><span class="thumb"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m7 15 15-6 19 7 16-7v39l-16 7-19-7-15 7Z" fill="#fce9d1" stroke="#632649" stroke-width="2.5" stroke-linejoin="round"/><path d="M22 10v37m19-30v37" stroke="#a85e74" stroke-width="2"/><path d="M8 44q13-19 21-16t12 1" stroke="#833352" stroke-width="2" fill="none" stroke-dasharray="4 3"/><path d="M41 14c-6 0-10 4-10 10 0 7 10 17 10 17s10-10 10-17c0-6-4-10-10-10Z" fill="#ab3d5c"/><circle cx="41" cy="24" r="4" fill="#fff7e6"/></svg></span><div><h2>旅行路线选择器</h2><p>按玩法和预算，挑选上海市内或周边 10 座城市的路线。</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="item" href="steady-study/index.html"><span class="thumb"><svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#5c304b" stroke-width="2.5" stroke-linejoin="round"><path fill="#784966" d="M6 18q15-4 26 3 11-7 26-3v35q-15-4-26 2-11-6-26-2Z"/><path fill="#fff3df" d="M9 12q14-3 23 4 10-7 23-4v36q-13-3-23 4-9-7-23-4Z"/><path d="M32 16v35m-17-31 11 2m-11 6 11 2m-11 6 11 2m12-3 11-2m-11 8 11-2"/></g><path fill="#ad4062" d="m40 10 9-2v19l-4-3-5 5Z"/></svg></span><div><h2>稳步学习</h2><p>从 12 周课程进入模拟实战，按周记录笔记和小测结果。</p></div><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></main>
 <footer><span>练习与收藏留在本机，可按作品导出。</span><a href="../weekend-explorer/index.html">周末探索 ↗</a></footer></div></body></html>
